@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+
+  <!-- Modern Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background: #f5f5f5;
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="text-gray-900">
+
+  <!-- NAVBAR V2 -->
+  <header class="bg-white shadow-md py-4">
+    <div class="max-w-6xl mx-auto px-6 flex items-center justify-between">
+      <h1 class="text-3xl font-bold flex items-center gap-3">
+          <!-- MTB sprocket icon (realistic MTB chainring) -->
+          
+          <img src="Sprocket-Sales-logo.png" alt="Sprocket Sales Logo" class="h-12 w-auto">
+        </h1>
+      <nav class="flex gap-6 text-lg">
+        <a href="#bikes" class="hover:text-green-600">Bikes</a>
+        <a href="#about" class="hover:text-green-600">About</a>
+        <a href="#contact" class="hover:text-green-600">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO V2 -->
+  <section class="bg-gray-900 text-white py-32 text-center">
+    <h2 class="text-6xl font-extrabold">Find Your Next Bike</h2>
+    <p class="mt-6 text-xl max-w-2xl mx-auto opacity-80">Quality second‑hand mountain bikes restored with expert care.</p>
+    <a href="#bikes" class="inline-block mt-10 bg-green-600 hover:bg-green-700 text-white font-semibold px-10 py-4 rounded-xl text-lg transition">Explore Bikes</a>
+  </section>
+
+  <!-- FEATURED BIKES V2 -->
+  <section id="bikes" class="max-w-6xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold mb-12 text-center">Featured Bikes</h2>
+
+    <div class="grid md:grid-cols-3 gap-12">
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1595435934249-5df3e527db3a?auto=format&fit=crop&w=800&q=80" class="w-full h-64 object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold">Trek Marlin 7</h3>
+          <p class="text-gray-600 my-3">Trail‑ready · Lightweight · Hydraulic brakes</p>
+          <span class="text-green-600 font-bold text-xl">$550</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1518655048521-f130df041f66?auto=format&fit=crop&w=800&q=80" class="w-full h-64 object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold">Giant Talon 2</h3>
+          <p class="text-gray-600 my-3">Smooth riding · Reliable frame · Great for beginners</p>
+          <span class="text-green-600 font-bold text-xl">$480</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80" class="w-full h-64 object-cover" />
+        <div class="p-6">
+          <h3 class="text-2xl font-semibold">Specialized Rockhopper</h3>
+          <p class="text-gray-600 my-3">Durable · Versatile · Trusted performance</p>
+          <span class="text-green-600 font-bold text-xl">$620</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ABOUT V2 -->
+  <section id="about" class="bg-gray-100 py-20">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-4xl font-extrabold mb-6">About Us</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">We specialize in restoring used mountain bikes to peak condition. Every bike is inspected, tuned, and made ready for adventure — making high‑quality riding more affordable for everyone.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT V2 -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold mb-10 text-center">Contact Us</h2>
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+      <input type="text" placeholder="Your Name" class="p-4 rounded-xl bg-white border border-gray-300" />
+      <input type="email" placeholder="Email Address" class="p-4 rounded-xl bg-white border border-gray-300" />
+      <textarea placeholder="Your Message" class="md:col-span-2 p-4 rounded-xl bg-white border border-gray-300 h-40"></textarea>
+      <button class="md:col-span-2 bg-green-600 hover:bg-green-700 text-white py-4 rounded-xl text-xl font-semibold transition">Send Message</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 py-10 text-center text-gray-400">
+    <p>&copy; 2025 Sprocket Sales — All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
